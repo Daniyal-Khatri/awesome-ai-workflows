@@ -580,6 +580,16 @@
     "pricing_checked": "2026-10-26"
   },
   {
+    "name": "FairValid MCP",
+    "category": "Automation",
+    "url": "https://fairvalid.com/help/mcp",
+    "pricing": "Freemium",
+    "description": "Check supplied emails in assistant workflows with the official hosted MCP server",
+    "use": "Pre-send contact checks; account, 300 shared monthly credits",
+    "pricing_url": "https://fairvalid.com/pricing",
+    "pricing_checked": "2026-12-16"
+  },
+  {
     "name": "Otter.ai",
     "category": "Meetings",
     "url": "https://otter.ai",

@@ -547,6 +547,7 @@ Stacks are ordered **beginner first**. Each one ends with its free-plan catch �
 | --- | --- | --- | --- |
 | [Zapier](https://zapier.com) | Connects apps so work moves by itself | 🔓 Freemium | Easy automation, no code |
 | [Make](https://www.make.com) | Draw automations and connect apps visually | 🔓 Freemium | Bigger, cheaper automations |
+| [FairValid MCP](https://fairvalid.com/help/mcp) | Check supplied emails in assistant workflows with the official hosted MCP server | 🔓 Freemium | Pre-send contact checks; account, 300 shared monthly credits |
 
 ### Meetings & Notes
 
