@@ -555,6 +555,7 @@ Stacks are ordered **beginner first**. Each one ends with its free-plan catch �
 | [Otter.ai](https://otter.ai) | Joins meetings and writes down every word | 🔓 Freemium | Automatic meeting notes |
 | [Fireflies.ai](https://fireflies.ai) | Records meetings and makes them searchable | 🔓 Freemium | Teams with many calls |
 | [tl;dv](https://tldv.io) | Records calls and shares the best clips | 🔓 Freemium | Sales and support call clips |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac, with local audio transcription and MCP support | 🔓 Freemium | Remembering what you saw and heard on your Mac |
 
 ### Design
 
