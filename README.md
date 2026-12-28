@@ -540,6 +540,7 @@ Stacks are ordered **beginner first**. Each one ends with its free-plan catch �
 | --- | --- | --- | --- |
 | [Simplified](https://simplified.com) | Writing, design and social posts in one app | 🔓 Freemium | All marketing in one place |
 | [Buffer](https://buffer.com) | Plan and post to social media with AI help | 🔓 Freemium | Posting to a few social accounts |
+| [Sofia](https://www.sofia-post.com/en) | Draft captions from photos sent via WhatsApp and schedule social posts | 🔓 Freemium | Local merchants sharing product photos from a phone |
 
 ### Automation
 

@@ -560,6 +560,16 @@
     "pricing_checked": "2026-10-26"
   },
   {
+    "name": "Sofia",
+    "category": "Marketing",
+    "url": "https://www.sofia-post.com/en",
+    "pricing": "Freemium",
+    "description": "Draft captions from photos sent via WhatsApp and schedule social posts",
+    "use": "Local merchants sharing product photos from a phone",
+    "pricing_url": "https://www.sofia-post.com/en/pricing",
+    "pricing_checked": "2026-12-28"
+  },
+  {
     "name": "Zapier",
     "category": "Automation",
     "url": "https://zapier.com",
